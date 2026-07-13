@@ -16,6 +16,8 @@ Use the gizmo on the comms console.
 
 # Compatibility:
 
+Rimworld 1.6
+
 Does not require any DLC; if you are missing the DLC, the category will not be included in the list.
 
 Automatically scans your mods, and if the mods use either QuestScriptDefs or IncidentDefs, they will be added to the Modded categories.
