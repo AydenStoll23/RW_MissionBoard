@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <ThingDef ParentName="BuildingBase">
+        <defName>FreeMissionBoard</defName>
+        <label>Mission Board</label>
+        <description>A mission board that allows you to select quests and incidents.</description>
+        <thingClass>Building</thingClass>
+
+        <graphicData>
+			<texPath>Things/Building/MissionBoard</texPath>
+			<graphicClass>Graphic_Multi</graphicClass>
+			<shaderType>Cutout</shaderType>
+			<drawSize>(2.5,2.5)</drawSize>
+		</graphicData>
+
+        <altitudeLayer>Building</altitudeLayer>
+        <passability>PassThroughOnly</passability>
+        <fillPercent>0.5</fillPercent>
+
+        <statBases>
+            <MaxHitPoints>100</MaxHitPoints>
+            <WorkToBuild>1000</WorkToBuild>
+            <Mass>10</Mass>
+            <Flammability>1.0</Flammability>
+        </statBases>
+
+        <size>(2,1)</size>
+
+        <costList>
+			<Silver>100</Silver>
+		</costList>
+
+        <designationCategory>Misc</designationCategory>
+        <hasInteractionCell>true</hasInteractionCell>
+        <interactionCellOffset>(0,0,-1)</interactionCellOffset>
+        <surfaceType>Item</surfaceType>
+
+        <comps>
+            <li Class="FreeMissionBoard.CompProperties_FreeMissionBoard">
+                <doableMissions>
+                    <li>
+                        <customLabel>Raid</customLabel>
+                        <incidentDef>RaidEnemy</incidentDef>
+                    </li>
+                </doableMissions>
+                <doableQuests>
+                    <li>
+                        <customLabel>Bandit Camp</customLabel>
+                        <incidentDef>OpportunitySite_BanditCamp</incidentDef>
+                    </li>
+                </doableQuests>
+            </li>
+        </comps>
+    </ThingDef>
+
+    <DesignatorDropdownGroupDef>
+        <defName>FreeMissionBoard_Designators</defName>
+    </DesignatorDropdownGroupDef>
+</Defs>

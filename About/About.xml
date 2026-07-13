@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+    <name>Mission Board</name>
+    <author>AlphaHawk59</author>
+    <packageId>AlphaHawk59.missionboard</packageId>
+    <description>A mission board which lets you start (almost) any quest/event in the game and all DLCs.</description>
+	
+    <supportedVersions>
+        <li>1.6</li>
+    </supportedVersions>
+	
+	<loadAfter>
+    <li>Ludeon.RimWorld.Royalty</li>
+    <li>Ludeon.RimWorld.Ideology</li>
+    <li>Ludeon.RimWorld.Biotech</li>
+    <li>Ludeon.RimWorld.Anomaly</li>
+    <li>Ludeon.RimWorld.Odyssey</li>
+  </loadAfter>
+</ModMetaData>

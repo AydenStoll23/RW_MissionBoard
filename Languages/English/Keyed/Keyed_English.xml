@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <!-- Shared UI -->
+  <FMB_SelectCategory>Select a category:</FMB_SelectCategory>
+  <FMB_Close>(Close)</FMB_Close>
+  <FMB_Back>(Back)</FMB_Back>
+
+  <!-- Top-level category buttons -->
+  <FMB_Category_CombatEvents>Combat Events</FMB_Category_CombatEvents>
+  <FMB_Category_GoodEvents>Good Events</FMB_Category_GoodEvents>
+  <FMB_Category_Royalty>Royalty Quests</FMB_Category_Royalty>
+  <FMB_Category_Ideology>Ideology Quests</FMB_Category_Ideology>
+  <FMB_Category_Biotech>Biotech Quests</FMB_Category_Biotech>
+  <FMB_Category_Anomaly>Anomaly Quests</FMB_Category_Anomaly>
+  <FMB_Category_Odyssey>Odyssey Quests</FMB_Category_Odyssey>
+  <FMB_Category_ModdedQuests>Modded Quests</FMB_Category_ModdedQuests>
+  <FMB_Category_ModdedEvents>Modded Events</FMB_Category_ModdedEvents>
+
+  <!-- Random options -->
+  <FMB_RandomQuest>Random Quest</FMB_RandomQuest>
+  <FMB_RandomEvent>Random Event</FMB_RandomEvent>
+
+  <!-- Combat category -->
+  <FMB_Combat_Title>Select a combat event:</FMB_Combat_Title>
+  <FMB_Combat_Raid>Raid</FMB_Combat_Raid>
+  <FMB_Combat_ManhunterPack>Manhunter Pack</FMB_Combat_ManhunterPack>
+  <FMB_Combat_Infestation>Infestation</FMB_Combat_Infestation>
+  <FMB_Combat_MechCluster>Mechanoid Cluster</FMB_Combat_MechCluster>
+  <FMB_Combat_BanditCamp>Bandit Camp</FMB_Combat_BanditCamp>
+  <FMB_Combat_ChasedRefugee>Chased Refugee</FMB_Combat_ChasedRefugee>
+  <FMB_Combat_PrisonerRescue>Prisoner Rescue</FMB_Combat_PrisonerRescue>
+  <FMB_Combat_DownedRefugee>Downed Refugee</FMB_Combat_DownedRefugee>
+
+  <!-- Good Events category -->
+  <FMB_Good_Title>Select a quest or event:</FMB_Good_Title>
+  <FMB_Good_TradeCaravan>Trade Caravan</FMB_Good_TradeCaravan>
+  <FMB_Good_OrbitalTrader>Orbital Trader</FMB_Good_OrbitalTrader>
+  <FMB_Good_VisitorGroup>Visitor Group</FMB_Good_VisitorGroup>
+  <FMB_Good_CargoPods>Cargo Pods</FMB_Good_CargoPods>
+  <FMB_Good_AnimalSelfTame>Animal Self-Tame</FMB_Good_AnimalSelfTame>
+  <FMB_Good_Meteorite>Meteorite</FMB_Good_Meteorite>
+  <FMB_Good_ItemStash>Item Stash</FMB_Good_ItemStash>
+  <FMB_Good_PeaceTalks>Peace Talks</FMB_Good_PeaceTalks>
+  <FMB_Good_WandererJoin>Wanderer Join</FMB_Good_WandererJoin>
+
+  <!-- Royalty category -->
+  <FMB_Royalty_Title>Select a Royalty quest:</FMB_Royalty_Title>
+  <FMB_Royalty_ShuttleCrash>Shuttle Crash</FMB_Royalty_ShuttleCrash>
+  <FMB_Royalty_LendPawns>Lend Pawns</FMB_Royalty_LendPawns>
+  <FMB_Royalty_LureMechCluster>Lure Mech Cluster</FMB_Royalty_LureMechCluster>
+  <FMB_Royalty_LureManhunter>Lure Manhunter Pack</FMB_Royalty_LureManhunter>
+  <FMB_Royalty_RefugeeManhunter>Refugee - Manhunter</FMB_Royalty_RefugeeManhunter>
+  <FMB_Royalty_LureInfestation>Lure Infestation</FMB_Royalty_LureInfestation>
+  <FMB_Royalty_RefugeeInfestation>Refugee - Infestation</FMB_Royalty_RefugeeInfestation>
+  <FMB_Royalty_ForcedWeather>Forced Weather</FMB_Royalty_ForcedWeather>
+  <FMB_Royalty_RefugeeWeather>Refugee - Weather</FMB_Royalty_RefugeeWeather>
+  <FMB_Royalty_SiteHarrassment>Site Harrassment</FMB_Royalty_SiteHarrassment>
+  <FMB_Royalty_RefugeeSite>Refugee - Site</FMB_Royalty_RefugeeSite>
+  <FMB_Royalty_LureRaid>Lure Raid</FMB_Royalty_LureRaid>
+  <FMB_Royalty_RefugeeRaid>Refugee - Raid</FMB_Royalty_RefugeeRaid>
+  <FMB_Royalty_RefugeeMystery>Refugee - Mystery</FMB_Royalty_RefugeeMystery>
+  <FMB_Royalty_BuildMonument>Build Monument</FMB_Royalty_BuildMonument>
+  <FMB_Royalty_Hospitality>Hospitality</FMB_Royalty_Hospitality>
+
+  <!-- Ideology category -->
+  <FMB_Ideology_Title>Select an Ideology quest:</FMB_Ideology_Title>
+  <FMB_Ideology_AncientComplex>Ancient Complex</FMB_Ideology_AncientComplex>
+  <FMB_Ideology_Beggars>Beggars</FMB_Ideology_Beggars>
+  <FMB_Ideology_WorkSite>Work Site</FMB_Ideology_WorkSite>
+
+  <!-- Biotech category -->
+  <FMB_Biotech_Title>Select a Biotech quest:</FMB_Biotech_Title>
+  <FMB_Biotech_AncientMechanitorComplex>Ancient Mechanitor Complex</FMB_Biotech_AncientMechanitorComplex>
+  <FMB_Biotech_PollutionDump>Pollution Dump Request</FMB_Biotech_PollutionDump>
+  <FMB_Biotech_SanguophageMeeting>Sanguophage Meeting</FMB_Biotech_SanguophageMeeting>
+  <FMB_Biotech_SanguophageShuttle>Sanguophage Shuttle Crash</FMB_Biotech_SanguophageShuttle>
+
+  <!-- Anomaly category -->
+  <FMB_Anomaly_Title>Select an Anomaly quest:</FMB_Anomaly_Title>
+  <FMB_Anomaly_DistressCall>Distress Call</FMB_Anomaly_DistressCall>
+  <FMB_Anomaly_Creepjoiner>Creepjoiner</FMB_Anomaly_Creepjoiner>
+  <FMB_Anomaly_MysteriousCargo>Mysterious Cargo</FMB_Anomaly_MysteriousCargo>
+
+  <!-- Odyssey category -->
+  <FMB_Odyssey_Title>Select an Odyssey quest:</FMB_Odyssey_Title>
+  <FMB_Odyssey_AlphaThrumbo>Alpha Thrumbo Sighting</FMB_Odyssey_AlphaThrumbo>
+  <FMB_Odyssey_AncientMercenaries>Ancient Mercenaries</FMB_Odyssey_AncientMercenaries>
+  <FMB_Odyssey_OrbitalFugitive>Orbital Fugitive</FMB_Odyssey_OrbitalFugitive>
+  <FMB_Odyssey_SpaceSite>Space Site</FMB_Odyssey_SpaceSite>
+
+  <!-- Modded Quests category -->
+  <FMB_ModdedQuests_Title>Select a quest from any mod:</FMB_ModdedQuests_Title>
+  <FMB_ModdedQuests_None>No modded quests found.</FMB_ModdedQuests_None>
+
+  <!-- Modded Events category -->
+  <FMB_ModdedEvents_Title>Select a modded event:</FMB_ModdedEvents_Title>
+  <FMB_ModdedEvents_None>No modded events found.</FMB_ModdedEvents_None>
+
+  <!-- Messages and errors -->
+  <FMB_EventTriggered>Event triggered: {0}</FMB_EventTriggered>
+  <FMB_EventCannotTrigger>Cannot trigger {0} right now (requirements not met).</FMB_EventCannotTrigger>
+  <FMB_RandomEventTriggered>Triggered random event: {0}</FMB_RandomEventTriggered>
+  <FMB_NoEventsFound>No valid incidents found to trigger.</FMB_NoEventsFound>
+  <FMB_NoQuestsFound>No available quests found.</FMB_NoQuestsFound>
+  <FMB_NoValidQuests>No valid quests found in list</FMB_NoValidQuests>
+  <FMB_QuestGenerateFail>Could not generate quest '{0}'. It may have unmet requirements.</FMB_QuestGenerateFail>
+  <FMB_QuestGenerateError>Error generating quest. Check debug log.</FMB_QuestGenerateError>
+  <FMB_IncidentNotFound>IncidentDef not found: {0}</FMB_IncidentNotFound>
+  <FMB_QuestNotFound>QuestScriptDef not found: {0}</FMB_QuestNotFound>
+
+</LanguageData>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?> 
+<Defs> 
+	<JobDef> 
+		<defName>UseFreeMissionBoard</defName> 
+		<driverClass>FreeMissionBoard.JobDriver_UseFreeMissionBoard</driverClass> 
+		<reportString>using mission board.</reportString> 
+	</JobDef> 
+</Defs>

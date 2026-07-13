@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <!-- Shared UI -->
+  <FMB_SelectCategory>选择一个类别：</FMB_SelectCategory>
+  <FMB_Close>（关闭）</FMB_Close>
+  <FMB_Back>（返回）</FMB_Back>
+
+  <!-- Top-level category buttons -->
+  <FMB_Category_CombatEvents>战斗事件</FMB_Category_CombatEvents>
+  <FMB_Category_GoodEvents>正面事件</FMB_Category_GoodEvents>
+  <FMB_Category_Royalty>皇权任务</FMB_Category_Royalty>
+  <FMB_Category_Ideology>意识形态任务</FMB_Category_Ideology>
+  <FMB_Category_Biotech>生物科技任务</FMB_Category_Biotech>
+  <FMB_Category_Anomaly>异常任务</FMB_Category_Anomaly>
+  <FMB_Category_Odyssey>奥德赛任务</FMB_Category_Odyssey>
+  <FMB_Category_ModdedQuests>模组任务</FMB_Category_ModdedQuests>
+  <FMB_Category_ModdedEvents>模组事件</FMB_Category_ModdedEvents>
+
+  <!-- Random options -->
+  <FMB_RandomQuest>随机任务</FMB_RandomQuest>
+  <FMB_RandomEvent>随机事件</FMB_RandomEvent>
+
+  <!-- Combat category -->
+  <FMB_Combat_Title>选择一个战斗事件：</FMB_Combat_Title>
+  <FMB_Combat_Raid>袭击</FMB_Combat_Raid>
+  <FMB_Combat_ManhunterPack>猎人群</FMB_Combat_ManhunterPack>
+  <FMB_Combat_Infestation>虫群入侵</FMB_Combat_Infestation>
+  <FMB_Combat_MechCluster>机械族集群</FMB_Combat_MechCluster>
+  <FMB_Combat_BanditCamp>土匪营地</FMB_Combat_BanditCamp>
+  <FMB_Combat_ChasedRefugee>被追逐的难民</FMB_Combat_ChasedRefugee>
+  <FMB_Combat_PrisonerRescue>俘虏救援</FMB_Combat_PrisonerRescue>
+  <FMB_Combat_DownedRefugee>倒下的难民</FMB_Combat_DownedRefugee>
+
+  <!-- Good Events category -->
+  <FMB_Good_Title>选择一个任务或事件：</FMB_Good_Title>
+  <FMB_Good_TradeCaravan>贸易商队</FMB_Good_TradeCaravan>
+  <FMB_Good_OrbitalTrader>轨道商人</FMB_Good_OrbitalTrader>
+  <FMB_Good_VisitorGroup>访客团</FMB_Good_VisitorGroup>
+  <FMB_Good_CargoPods>货物荚舱</FMB_Good_CargoPods>
+  <FMB_Good_AnimalSelfTame>动物自我驯化</FMB_Good_AnimalSelfTame>
+  <FMB_Good_Meteorite>陨石</FMB_Good_Meteorite>
+  <FMB_Good_ItemStash>物品储藏</FMB_Good_ItemStash>
+  <FMB_Good_PeaceTalks>和平谈判</FMB_Good_PeaceTalks>
+  <FMB_Good_WandererJoin>流浪者加入</FMB_Good_WandererJoin>
+
+  <!-- Royalty category -->
+  <FMB_Royalty_Title>选择一个皇权任务：</FMB_Royalty_Title>
+  <FMB_Royalty_ShuttleCrash>飞船坠毁</FMB_Royalty_ShuttleCrash>
+  <FMB_Royalty_LendPawns>借出殖民者</FMB_Royalty_LendPawns>
+  <FMB_Royalty_LureMechCluster>引诱机械族集群</FMB_Royalty_LureMechCluster>
+  <FMB_Royalty_LureManhunter>引诱猎人群</FMB_Royalty_LureManhunter>
+  <FMB_Royalty_RefugeeManhunter>难民 - 猎人群</FMB_Royalty_RefugeeManhunter>
+  <FMB_Royalty_LureInfestation>引诱虫群</FMB_Royalty_LureInfestation>
+  <FMB_Royalty_RefugeeInfestation>难民 - 虫群</FMB_Royalty_RefugeeInfestation>
+  <FMB_Royalty_ForcedWeather>强制天气</FMB_Royalty_ForcedWeather>
+  <FMB_Royalty_RefugeeWeather>难民 - 天气</FMB_Royalty_RefugeeWeather>
+  <FMB_Royalty_SiteHarrassment>地点骚扰</FMB_Royalty_SiteHarrassment>
+  <FMB_Royalty_RefugeeSite>难民 - 地点</FMB_Royalty_RefugeeSite>
+  <FMB_Royalty_LureRaid>引诱袭击</FMB_Royalty_LureRaid>
+  <FMB_Royalty_RefugeeRaid>难民 - 袭击</FMB_Royalty_RefugeeRaid>
+  <FMB_Royalty_RefugeeMystery>难民 - 神秘威胁</FMB_Royalty_RefugeeMystery>
+  <FMB_Royalty_BuildMonument>建造纪念碑</FMB_Royalty_BuildMonument>
+  <FMB_Royalty_Hospitality>接待任务</FMB_Royalty_Hospitality>
+
+  <!-- Ideology category -->
+  <FMB_Ideology_Title>选择一个意识形态任务：</FMB_Ideology_Title>
+  <FMB_Ideology_AncientComplex>远古建筑群</FMB_Ideology_AncientComplex>
+  <FMB_Ideology_Beggars>乞讨者</FMB_Ideology_Beggars>
+  <FMB_Ideology_WorkSite>工地</FMB_Ideology_WorkSite>
+
+  <!-- Biotech category -->
+  <FMB_Biotech_Title>选择一个生物科技任务：</FMB_Biotech_Title>
+  <FMB_Biotech_AncientMechanitorComplex>远古机械师建筑群</FMB_Biotech_AncientMechanitorComplex>
+  <FMB_Biotech_PollutionDump>污染倾倒请求</FMB_Biotech_PollutionDump>
+  <FMB_Biotech_SanguophageMeeting>血族会议</FMB_Biotech_SanguophageMeeting>
+  <FMB_Biotech_SanguophageShuttle>血族穿梭机</FMB_Biotech_SanguophageShuttle>
+
+  <!-- Anomaly category -->
+  <FMB_Anomaly_Title>选择一个异常任务：</FMB_Anomaly_Title>
+  <FMB_Anomaly_DistressCall>求救信号</FMB_Anomaly_DistressCall>
+  <FMB_Anomaly_Creepjoiner>古怪同伴加入</FMB_Anomaly_Creepjoiner>
+  <FMB_Anomaly_MysteriousCargo>神秘货物</FMB_Anomaly_MysteriousCargo>
+
+  <!-- Odyssey category -->
+  <FMB_Odyssey_Title>选择一个奥德赛任务：</FMB_Odyssey_Title>
+  <FMB_Odyssey_AlphaThrumbo>阿尔法敲击兽目击</FMB_Odyssey_AlphaThrumbo>
+  <FMB_Odyssey_AncientMercenaries>远古雇佣兵</FMB_Odyssey_AncientMercenaries>
+  <FMB_Odyssey_OrbitalFugitive>轨道逃亡者</FMB_Odyssey_OrbitalFugitive>
+  <FMB_Odyssey_SpaceSite>太空地点</FMB_Odyssey_SpaceSite>
+
+  <!-- Modded Quests category -->
+  <FMB_ModdedQuests_Title>选择任意模组的任务：</FMB_ModdedQuests_Title>
+  <FMB_ModdedQuests_None>未找到模组任务。</FMB_ModdedQuests_None>
+
+  <!-- Modded Events category -->
+  <FMB_ModdedEvents_Title>选择一个模组事件：</FMB_ModdedEvents_Title>
+  <FMB_ModdedEvents_None>未找到模组事件。</FMB_ModdedEvents_None>
+
+  <!-- Messages and errors -->
+  <FMB_EventTriggered>已触发事件：{0}</FMB_EventTriggered>
+  <FMB_EventCannotTrigger>当前无法触发 {0}（条件未满足）。</FMB_EventCannotTrigger>
+  <FMB_RandomEventTriggered>已触发随机事件：{0}</FMB_RandomEventTriggered>
+  <FMB_NoEventsFound>未找到可触发的有效事件。</FMB_NoEventsFound>
+  <FMB_NoQuestsFound>未找到可用任务。</FMB_NoQuestsFound>
+  <FMB_NoValidQuests>列表中未找到有效任务</FMB_NoValidQuests>
+  <FMB_QuestGenerateFail>无法生成任务"{0}"，可能存在未满足的条件。</FMB_QuestGenerateFail>
+  <FMB_QuestGenerateError>生成任务时发生错误，请查看调试日志。</FMB_QuestGenerateError>
+  <FMB_IncidentNotFound>未找到 IncidentDef：{0}</FMB_IncidentNotFound>
+  <FMB_QuestNotFound>未找到 QuestScriptDef：{0}</FMB_QuestNotFound>
+
+</LanguageData>
